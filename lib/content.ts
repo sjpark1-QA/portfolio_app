@@ -1,10 +1,10 @@
 export const site = {
-  name: "박서준",
+  name: "박성진",
   role: "QA 엔지니어",
   tagline: "품질을 설계하고, 리스크를 데이터로 설명합니다.",
   heroIntro:
     "기능·API·성능·자동화 테스트를 아우르며, 릴리스 전 품질 게이트를 설계하고 개선해 온 QA 엔지니어입니다.",
-  copyright: "© 2026 박서준. All rights reserved.",
+  copyright: "© 2026 박성진. All rights reserved.",
   resumePath: "/resume.pdf",
 } as const;
 
